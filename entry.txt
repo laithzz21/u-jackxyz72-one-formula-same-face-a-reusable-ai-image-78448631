@@ -1,0 +1,10 @@
+ONE FORMULA, SAME FACE — copy, fill slots, reuse forever:
+
+[IDENTITY LOCK: name/age/features/hair/wardrobe anchor] + [STYLE LOCK: medium, lens, palette] + [LIGHT LOCK: source, direction, contrast] + [SCENE: place/action/props] + [CAMERA: shot/angle] + "same person, identical face, no redesign, no age change"
+
+Example — Nour, 28, olive skin, dark bob, freckle left cheek, mustard scarf; style: warm editorial photo, 50mm, teal+amber; light: soft window-left, low contrast.
+1) Nour + locks + rainy bookshop, reaching for top shelf, medium shot.
+2) Nour + locks + rooftop dawn, holding chipped blue mug, close-up.
+3) Nour + locks + night tram, reflection in window, over-shoulder.
+
+Check before accept: freckle/hair/scarf unchanged? face not beautified/younger? light still soft window-left? teal+amber holds, no neon drift? hands/props clean? Fail one? Regenerate scene only — never edit the locks.
